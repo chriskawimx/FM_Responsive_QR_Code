@@ -22,8 +22,7 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Live Site URL: [Add live site URL here](https://chriskawimx.github.io/Frontend_Mentor/qr-code-component-main/)
 
 ## My process
 
@@ -45,5 +44,4 @@ Not entirely confident and need practice/ examples
 - Image resizing
 - Scalability (Code works but not sure if i focus on getting the code to work rather than using the best methods)
 
-**Note: Delete this note and the content within this section and replace with your own plans for continued development.**
 
