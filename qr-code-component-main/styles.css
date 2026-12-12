@@ -1,3 +1,40 @@
+*, ::before, ::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
+:root {
+    /* Colors */
+    --white: hsl(0, 0%, 100%); 
+    --slate-300: hsl(212, 45%, 89%);
+    --slate-500: hsl(216, 15%, 48%);
+    --slate-900: hsl(218, 44%, 22%);
+
+    /* Typography */
+    --main-font: 'Outfit', Sans-serif;
+
+    /* Font Size */
+    --fs-100: 0.25rem;
+    --fs-200: 0.5rem;
+    --fs-300: 0.75rem;
+    --fs-400: 1rem;
+    --fs-500: 1.25rem;
+    --fs-600: 1.50rem;
+    --fs-700: 1.75rem;
+    --fs-800: 2rem;
+
+    /* Spacing */
+    --p-100: 0.25rem;
+    --p-200: 0.5rem;
+    --p-300: 0.75rem;
+    --p-400: 1rem;
+    --p-500: 1.25rem;
+    --p-600: 1.50rem;
+    --p-700: 1.75rem;
+    --p-800: 2rem;
+}
+
+/* Atrribution styles */
 .attribution { font-size: 0.6875rem; text-align: center; }
 .attribution a { color: hsl(228, 45%, 44%); }
