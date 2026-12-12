@@ -22,7 +22,7 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 
 ### Links
 
-- Live Site URL: [Add live site URL here](https://chriskawimx.github.io/Frontend_Mentor/qr-code-component-main/)
+- Live Site URL: [Add live site URL here](https://chriskawimx.github.io/FM_Responsive_QR_Code/index.html)
 
 ## My process
 
