@@ -1,40 +1,104 @@
-*, ::before, ::after {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+*,
+::before,
+::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 :root {
-    /* Colors */
-    --white: hsl(0, 0%, 100%); 
-    --slate-300: hsl(212, 45%, 89%);
-    --slate-500: hsl(216, 15%, 48%);
-    --slate-900: hsl(218, 44%, 22%);
+  /* Colors */
+  --white: hsl(0, 0%, 100%);
+  --slate-300: hsl(212, 45%, 89%);
+  --slate-500: hsl(216, 15%, 48%);
+  --slate-900: hsl(218, 44%, 22%);
 
-    /* Typography */
-    --main-font: 'Outfit', Sans-serif;
+  /* Typography */
+  --main-font: "Outfit", Sans-serif;
 
-    /* Font Size */
-    --fs-100: 0.25rem;
-    --fs-200: 0.5rem;
-    --fs-300: 0.75rem;
-    --fs-400: 1rem;
-    --fs-500: 1.25rem;
-    --fs-600: 1.50rem;
-    --fs-700: 1.75rem;
-    --fs-800: 2rem;
+  /* Font Size */
+  --fs-100: 0.25rem;
+  --fs-200: 0.5rem;
+  --fs-300: 0.75rem;
+  --fs-400: 1rem;
+  --fs-500: 1.25rem;
+  --fs-600: 1.5rem;
+  --fs-700: 1.75rem;
+  --fs-800: 2rem;
 
-    /* Spacing */
-    --p-100: 0.25rem;
-    --p-200: 0.5rem;
-    --p-300: 0.75rem;
-    --p-400: 1rem;
-    --p-500: 1.25rem;
-    --p-600: 1.50rem;
-    --p-700: 1.75rem;
-    --p-800: 2rem;
+  /* Spacing */
+  --p-100: 0.25rem;
+  --p-200: 0.5rem;
+  --p-300: 0.75rem;
+  --p-400: 1rem;
+  --p-500: 1.25rem;
+  --p-600: 1.5rem;
+  --p-700: 1.75rem;
+  --p-800: 2rem;
 }
 
-/* Atrribution styles */
-.attribution { font-size: 0.6875rem; text-align: center; }
-.attribution a { color: hsl(228, 45%, 44%); }
+/* Body styles */
+body {
+  height: 100vh;
+  background-color: var(--slate-300);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Grid setup */
+main {
+  display: grid;
+  grid-template-columns: 1fr;
+  width: 90%;
+}
+
+/* QR component */
+.wrapper {
+  grid-column: span 1/2;
+  background-color: var(--white);
+  padding: var(--p-400);
+  border-radius: 4%;
+}
+
+.wrapper figure {
+  max-width: 100%;
+}
+
+.QR-code {
+  width: 100%;
+  border-radius: 2.5%;
+}
+
+.content {
+  padding: var(--p-500) var(--p-200);
+}
+
+h1,
+p {
+  text-align: center;
+  font-family: var(--main-font);
+}
+
+h1 {
+  font-size: var(--fs-600);
+  color: var(--slate-900);
+  padding-bottom: var(--p-400);
+}
+
+p {
+  color: var(--slate-500);
+}
+
+/* Screens larger than 400px */
+
+@media screen and (min-width: 340px) {
+  main {
+    max-width: 340px;
+  }
+
+  .content {
+    padding: var(--p-500) var(--p-400);
+  }
+}
